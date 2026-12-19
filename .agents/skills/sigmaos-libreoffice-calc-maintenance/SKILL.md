@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libreoffice-calc-maintenance
-description: Maintain SigmaOS-libreoffice-calc (system): LibreOffice Calc spreadsheet integration for SigmaOS
+description: "Maintain SigmaOS-libreoffice-calc (system): LibreOffice Calc spreadsheet integration for SigmaOS"
 ---
 
 # SigmaOS-libreoffice-calc Maintenance & Parity Skill
